@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bus Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🚌 Bus Booking</h1>
+
+    <div class="top">
+        <div class="form">
+            <input id="name" placeholder="Name">
+            <input id="email" placeholder="Email">
+            <input id="phone" placeholder="Phone">
+            <select id="bus">
+                <option value="">Select Bus</option>
+                <option value="Bus 1">Bus 1</option>
+                <option value="Bus 2">Bus 2</option>
+                <option value="Bus 3">Bus 3</option>
+            </select>
+            <button onclick="bookBus()">Book</button>
+        </div>
+
+        <div class="filter">
+            <label>Filter:</label>
+            <select id="filterBus" onchange="renderBookings()">
+                <option value="All">All</option>
+                <option value="Bus 1">Bus 1</option>
+                <option value="Bus 2">Bus 2</option>
+                <option value="Bus 3">Bus 3</option>
+            </select>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Bus</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="bookingList"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
